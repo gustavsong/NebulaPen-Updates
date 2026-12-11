@@ -1,0 +1,14 @@
+{
+  "files": {
+    "NebulaPen-0.5.1-beta.902-Windows-Portable-Candidate.zip": {
+      "sha256": "461011137976dd2e94f2cf311b0e6419c7ddc883b1be71c0cab06ffa40f38840",
+      "bytes": 1312224
+    }
+  },
+  "channel": "channel-test",
+  "beta": 902,
+  "binaries": {
+    "NebulaPen.exe": "71c618d565e3272c50ee8a1317772f45d8f789502983f35981c774bb976e038f"
+  },
+  "version": "0.5.1"
+}
